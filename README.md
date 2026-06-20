@@ -74,7 +74,7 @@ Technologie
 
 ---
 
-## 📁 Struktura projektu
+Struktura projektu
 
 ```
 portfolio-studenta/
